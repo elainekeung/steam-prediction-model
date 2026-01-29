@@ -1,0 +1,12 @@
+---
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: ekeung
+resources:
+  - ../../base
+  - virtual-service.yaml
+  - hpa-api.yaml
+images:
+  - name: lab4
+    newName: w255mids.azurecr.io/ekeung/lab4
+    newTag: "599df86"
